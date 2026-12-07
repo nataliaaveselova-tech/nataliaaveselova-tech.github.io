@@ -3,62 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Каталог страниц</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Каталог сайтов и статей проекта "Интервью 3в1" Наталии Кажаровой</title>
+    <link rel="stylesheet" href="/css/style.css">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; background-color: #f9f9f9; margin: 0; padding: 20px; }
-        .container { max-width: 800px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
-        h1 { border-bottom: 2px solid #eaeaea; padding-bottom: 10px; margin-top: 0; }
-        input[type="text"] { width: 100%; padding: 12px 15px; margin-bottom: 25px; border: 1px solid #ccc; border-radius: 6px; font-size: 16px; box-sizing: border-box; transition: border-color 0.3s; }
-        input[type="text"]:focus { outline: none; border-color: #0366d6; }
-        ul { list-style: none; padding: 0; }
-        li { margin-bottom: 12px; border-bottom: 1px solid #f0f0f0; padding-bottom: 10px; }
-        li:last-child { border-bottom: none; }
-        a { color: #0366d6; text-decoration: none; font-weight: 500; font-size: 18px; }
-        a:hover { text-decoration: underline; }
-        .file-path { display: block; font-size: 13px; color: #888; margin-top: 4px; font-family: monospace; }
-        .back-link { display: inline-block; margin-top: 20px; padding: 10px 15px; background-color: #f1f8ff; border-radius: 5px; text-decoration: none; color: #0366d6; font-weight: normal; font-size: 16px; }
-        .back-link:hover { background-color: #e1f0ff; text-decoration: none; }
-        .empty-message { color: #999; font-style: italic; display: none; margin-top: 20px; text-align: center; }
+        :root { --bg:#fbfaff; --ink:#1d1b2e; --muted:#7a7790; --accent:#6c5ce7; --accent-soft:#eeebff; --card:rgba(255,255,255,.72); --line:rgba(108,92,231,.14); }
+        * { box-sizing: border-box; }
+        body { margin:0; padding:48px 20px 80px; font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); line-height:1.6;
+               background: radial-gradient(900px 500px at 10% -10%, #e9e4ff 0%, transparent 60%), radial-gradient(800px 500px at 100% 0%, #ffe9f1 0%, transparent 55%), radial-gradient(700px 500px at 50% 110%, #e3f4ff 0%, transparent 60%), var(--bg); min-height:100vh; }
+        .container { max-width:880px; margin:0 auto; }
+        .hero { text-align:center; margin-bottom:36px; }
+        .badge { display:inline-block; padding:6px 14px; border-radius:999px; background:var(--accent-soft); color:var(--accent); font-size:13px; font-weight:600; letter-spacing:.02em; margin-bottom:18px; }
+        h1 { font-size:clamp(28px,5vw,46px); line-height:1.15; letter-spacing:-.02em; font-weight:800; margin:0; }
+        .search-wrap { position:sticky; top:12px; z-index:5; margin:0 0 28px; }
+        input[type="text"] { width:100%; padding:16px 22px; font-size:16px; color:var(--ink); border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.85); backdrop-filter:blur(14px); box-shadow:0 8px 30px rgba(108,92,231,.08); transition:.25s; }
+        input[type="text"]:focus { outline:none; border-color:var(--accent); box-shadow:0 8px 30px rgba(108,92,231,.18); }
+        ul { list-style:none; padding:0; margin:0; display:grid; gap:14px; }
+        li { background:var(--card); backdrop-filter:blur(14px); border:1px solid var(--line); border-radius:24px; padding:20px 24px; box-shadow:0 4px 20px rgba(29,27,46,.04); transition:transform .25s, box-shadow .25s; }
+        li:hover { transform:translateY(-3px); box-shadow:0 14px 34px rgba(108,92,231,.14); }
+        a { color:var(--ink); text-decoration:none; font-weight:650; font-size:19px; }
+        li a:hover { color:var(--accent); }
+        .file-path { display:block; font-size:13px; color:var(--muted); margin-top:4px; font-family:ui-monospace,Menlo,monospace; }
+        .back-link { display:inline-block; margin-top:32px; padding:12px 22px; background:var(--accent); color:#fff; border-radius:999px; font-size:15px; font-weight:600; box-shadow:0 8px 24px rgba(108,92,231,.3); transition:.25s; }
+        .back-link:hover { transform:translateY(-2px); }
+        .empty-message { color:var(--muted); display:none; margin-top:24px; text-align:center; }
+        @media (max-width:600px){ body{padding:28px 14px 60px;} li{padding:16px 18px;} a{font-size:17px;} }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Каталог страниц</h1>
-        <input type="text" id="searchInput" placeholder="Поиск по названию статьи...">
+        <div class="hero">
+            <span class="badge">Интервью 3в1</span>
+            <h1>Каталог сайтов и статей проекта "Интервью 3в1" Наталии Кажаровой</h1>
+        </div>
+        <div class="search-wrap"><input type="text" id="searchInput" placeholder="Поиск по названию статьи..."></div>
         <ul id="pageList">
-            <li><a href="Veronikafain.html">Вероника Файн — коуч и наставник: адаптация к новой должности и роли</a><span class="file-path">Veronikafain.html</span></li>
-            <li><a href="elenamarinamax.html">Елена Марина — маркетолог-стратег: маркетинг с нуля для экспертов и бизнеса</a><span class="file-path">elenamarinamax.html</span></li>
-            <li><a href="img/interviewolgavorobieva122026.html">«Платят за лучшую версию себя»: Ольга Воробьева о коучинге, травмах и бизнесе</a><span class="file-path">img/interviewolgavorobieva122026.html</span></li>
-            <li><a href="inessachytkaya.html">Психолог для женщин Инесса Чуткая — онлайн-консультация в период перемен</a><span class="file-path">inessachytkaya.html</span></li>
-            <li><a href="interview.html">Онлайн интервью для экспертов: статья + лендинг | Натали Кажарова</a><span class="file-path">interview.html</span></li>
-            <li><a href="interviewmaksimlisovskydec2026.html">Голос как инструмент влияния. 21 год у микрофона: наставник по технике речи о том, как научить человека звучать?</a><span class="file-path">interviewmaksimlisovskydec2026.html</span></li>
-            <li><a href="interviewmarinakolochenkovanov2026.html">Интервью с психологом Мариной Колоченковой</a><span class="file-path">interviewmarinakolochenkovanov2026.html</span></li>
-            <li><a href="interviewolgavorobieva122026.html">«Платят за лучшую версию себя»: Ольга Воробьева о коучинге, травмах и бизнесе</a><span class="file-path">interviewolgavorobieva122026.html</span></li>
-            <li><a href="lmashamavashigold.html">Маша Маваши — коуч для лидеров: консультация</a><span class="file-path">lmashamavashigold.html</span></li>
-            <li><a href="lubovzorina.html">Любовь Зорина — наставник для экспертов: система продаж и доход на ваших знаниях</a><span class="file-path">lubovzorina.html</span></li>
-            <li><a href="mashamavashisilver.html">Маша Маваши — коуч для лидеров: консультация</a><span class="file-path">mashamavashisilver.html</span></li>
-            <li><a href="vebinaryikosmetolog.html">Вебинары для косметологов под ключ · Я косметолог</a><span class="file-path">vebinaryikosmetolog.html</span></li>
-            <li><a href="vipgolos.html">Голос как инструмент влияния — курс по технике речи, Максим Лисовский</a><span class="file-path">vipgolos.html</span></li>
-            <li><a href="vipgolos_20261.html">Голос как инструмент влияния — курс по технике речи, Максим Лисовский</a><span class="file-path">vipgolos_20261.html</span></li>
-            <li><a href="vitaliydydyshko.html">Виталий Дыдышко — ИИ-агенты и автоматизация продаж для бизнеса | Vionex</a><span class="file-path">vitaliydydyshko.html</span></li>
+            <li><a href="/lubovzorina.html">Любовь Зорина — наставник для экспертов: система продаж и доход на ваших знаниях</a><span class="file-path">lubovzorina.html</span></li>
+            <li><a href="/vitaliydydyshko.html">Виталий Дыдышко — ИИ-агенты и автоматизация продаж для бизнеса | Vionex</a><span class="file-path">vitaliydydyshko.html</span></li>
+            <li><a href="/vipgolos_20261.html">Голос как инструмент влияния — курс по технике речи, Максим Лисовский</a><span class="file-path">vipgolos_20261.html</span></li>
+            <li><a href="/interviewmarinakolochenkovanov2026.html">Интервью с психологом Мариной Колоченковой</a><span class="file-path">interviewmarinakolochenkovanov2026.html</span></li>
+            <li><a href="/interviewmaksimlisovskydec2026.html">Голос как инструмент влияния. 21 год у микрофона: наставник по технике речи о том, как научить человека звучать?</a><span class="file-path">interviewmaksimlisovskydec2026.html</span></li>
+            <li><a href="/vipgolos.html">Голос как инструмент влияния — курс по технике речи, Максим Лисовский</a><span class="file-path">vipgolos.html</span></li>
+            <li><a href="/interviewolgavorobieva122026.html">«Платят за лучшую версию себя»: Ольга Воробьева о коучинге, травмах и бизнесе</a><span class="file-path">interviewolgavorobieva122026.html</span></li>
+            <li><a href="/img/interviewolgavorobieva122026.html">«Платят за лучшую версию себя»: Ольга Воробьева о коучинге, травмах и бизнесе</a><span class="file-path">img/interviewolgavorobieva122026.html</span></li>
+            <li><a href="/inessachytkaya.html">Психолог для женщин Инесса Чуткая — онлайн-консультация в период перемен</a><span class="file-path">inessachytkaya.html</span></li>
+            <li><a href="/Veronikafain.html">Вероника Файн — коуч и наставник: адаптация к новой должности и роли</a><span class="file-path">Veronikafain.html</span></li>
+            <li><a href="/elenamarinamax.html">Елена Марина — маркетолог-стратег: маркетинг с нуля для экспертов и бизнеса</a><span class="file-path">elenamarinamax.html</span></li>
+            <li><a href="/mashamavashisilver.html">Маша Маваши — коуч для лидеров: консультация</a><span class="file-path">mashamavashisilver.html</span></li>
+            <li><a href="/lmashamavashigold.html">Маша Маваши — коуч для лидеров: консультация</a><span class="file-path">lmashamavashigold.html</span></li>
+            <li><a href="/vebinaryikosmetolog.html">Вебинары для косметологов под ключ · Я косметолог</a><span class="file-path">vebinaryikosmetolog.html</span></li>
+            <li><a href="/interview.html">Онлайн интервью для экспертов: статья + лендинг | Натали Кажарова</a><span class="file-path">interview.html</span></li>
         </ul>
         <p id="emptyMessage" class="empty-message">По вашему запросу ничего не найдено.</p>
-        <a href="index.html" class="back-link">← Вернуться на главную</a>
+        <a href="/" class="back-link">← Вернуться на главную</a>
     </div>
     <script>
         document.getElementById("searchInput").addEventListener("input", function() {
             const filter = this.value.toLowerCase();
-            const listItems = document.querySelectorAll("#pageList li");
             let visibleCount = 0;
-            listItems.forEach(item => {
-                const text = item.textContent.toLowerCase();
-                if (text.includes(filter)) {
-                    item.style.display = "";
-                    visibleCount++;
-                } else {
-                    item.style.display = "none";
-                }
+            document.querySelectorAll("#pageList li").forEach(item => {
+                const show = item.textContent.toLowerCase().includes(filter);
+                item.style.display = show ? "" : "none";
+                if (show) visibleCount++;
             });
             document.getElementById("emptyMessage").style.display = visibleCount === 0 ? "block" : "none";
         });
