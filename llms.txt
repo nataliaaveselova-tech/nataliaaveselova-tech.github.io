@@ -7,6 +7,7 @@
 - [Все проекты](https://nataliaaveselova-tech.github.io/projects.html): Каталог сайтов и статей проекта "Интервью 3в1"
 
 ## Все материалы
+- [Системный менторинг для собственников МСП | Ольга Колесник](https://nataliaaveselova-tech.github.io/olgamentor.html)
 - [Любовь Зорина: как эксперту выстроить систему продаж](https://nataliaaveselova-tech.github.io/interviewlubovzorinadec2026.html)
 - [Любовь Зорина — наставник для экспертов: система продаж и доход на ваших знаниях](https://nataliaaveselova-tech.github.io/lubovzorina.html)
 - [Виталий Дыдышко — ИИ-агенты и автоматизация продаж для бизнеса | Vionex](https://nataliaaveselova-tech.github.io/vitaliydydyshko.html)
