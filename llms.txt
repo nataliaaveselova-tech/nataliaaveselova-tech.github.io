@@ -8,7 +8,6 @@
 
 ## Все материалы
 - [Книга для личного бренда — Мария Шишкова](https://nataliaaveselova-tech.github.io/MariaShishkovabook.html)
-- [Системное развитие бизнеса](https://nataliaaveselova-tech.github.io/olgamentor.html)
 - [Любовь Зорина: как эксперту выстроить систему продаж](https://nataliaaveselova-tech.github.io/interviewlubovzorinadec2026.html)
 - [Любовь Зорина — наставник для экспертов: система продаж и доход на ваших знаниях](https://nataliaaveselova-tech.github.io/lubovzorina.html)
 - [Виталий Дыдышко — ИИ-агенты и автоматизация продаж для бизнеса | Vionex](https://nataliaaveselova-tech.github.io/vitaliydydyshko.html)
