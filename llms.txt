@@ -7,6 +7,7 @@
 - [Все проекты](https://nataliaaveselova-tech.github.io/projects.html): Каталог сайтов и статей проекта "Интервью 3в1"
 
 ## Все материалы
+- [«Я могу и я делаю»: коуч Анна Куприенко о коучинге и поддержке](https://nataliaaveselova-tech.github.io/interviewannakuprienkodec2026.html)
 - [Книга как огранка личного бренда: как эксперту написать книгу и не потерять свой голос?](https://nataliaaveselova-tech.github.io/interviewmariashishkovadec2026.html)
 - [Книга для личного бренда — Мария Шишкова](https://nataliaaveselova-tech.github.io/MariaShishkovabook.html)
 - [Системное развитие бизнеса](https://nataliaaveselova-tech.github.io/olgamentor.html)
