@@ -7,6 +7,7 @@
 - [Все проекты](https://nataliaaveselova-tech.github.io/projects.html): Каталог сайтов и статей проекта "Интервью 3в1"
 
 ## Все материалы
+- [Законная работа как гарантия безопасности бизнеса: интервью с Натальей Ерохиной](https://nataliaaveselova-tech.github.io/interviewnataliaerokhina.html)
 - [Ирина Кулида: интервью с гештальт-терапевтом — «Путь к целостности»](https://nataliaaveselova-tech.github.io/interviewirinakulida.html)
 - [Психолог, гештальт-терапевт в Хабаровске и онлайн — Ирина Кулида](https://nataliaaveselova-tech.github.io/irinakulida.html)
 - [Анна Куприенко — коуч ICF для работающих мам в эмиграции | Запись на консультацию](https://nataliaaveselova-tech.github.io/annakuprienko.html)
