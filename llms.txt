@@ -5,6 +5,7 @@
 ## Основные страницы
 - [Главная](https://nataliaaveselova-tech.github.io/index.html): О Наталье и услугах
 - [Все проекты](https://nataliaaveselova-tech.github.io/projects.html): Каталог сайтов и статей проекта "Интервью 3в1"
+- [Отзывы участников интервью](https://t.me/Vipinterview): Telegram-канал с отзывами
 
 ## Все материалы
 - [Законная работа как гарантия безопасности бизнеса: интервью с Натальей Ерохиной](https://nataliaaveselova-tech.github.io/interviewnataliaerokhina.html)
