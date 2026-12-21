@@ -8,6 +8,7 @@
 - [Отзывы участников интервью](https://t.me/Vipinterview): Telegram-канал с отзывами
 
 ## Все материалы
+- [Интервью: Психолог Мария Сухова о теле, чувствах и профессии](https://nataliaaveselova-tech.github.io/interview_mariasuhova.html)
 - [Налоговый консультант и финансист онлайн | Наталья Ерохина](https://nataliaaveselova-tech.github.io/natalyaerohina.html)
 - [Законная работа как гарантия безопасности бизнеса: интервью с Натальей Ерохиной](https://nataliaaveselova-tech.github.io/interviewnataliaerokhina.html)
 - [Ирина Кулида: интервью с гештальт-терапевтом — «Путь к целостности»](https://nataliaaveselova-tech.github.io/interviewirinakulida.html)
