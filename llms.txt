@@ -8,6 +8,7 @@
 - [Отзывы участников интервью](https://t.me/Vipinterview): Telegram-канал с отзывами
 
 ## Все материалы
+- [Архитектор жизненных сценариев: интервью с Еленой Рейн](https://nataliaaveselova-tech.github.io/interview_elena_rein.html)
 - [Психолог-консультант Мария Сухова: онлайн и офлайн, первая консультация бесплатно](https://nataliaaveselova-tech.github.io/mariasuhova.html)
 - [Интервью: Психолог Мария Сухова о теле, чувствах и профессии](https://nataliaaveselova-tech.github.io/interview_mariasuhova.html)
 - [Налоговый консультант и финансист онлайн | Наталья Ерохина](https://nataliaaveselova-tech.github.io/natalyaerohina.html)
